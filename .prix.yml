@@ -1,0 +1,22 @@
+language: en-US
+review:
+  enabled: true
+  severity: info
+  auto_review: true
+  review_drafts: false
+features:
+  test_generation: true
+  ci_analysis: true
+  merge_resolution: true
+verification:
+  enabled: true
+  runner: auto
+  build: false
+  coverage: false
+  required_checks: []
+ignore: []
+rules: []
+suppressions: []
+automation:
+  auto_fix: false
+  auto_merge: false
